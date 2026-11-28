@@ -130,7 +130,7 @@ a:focus-visible, button:focus-visible { outline:3px solid #f69b50; outline-offse
 
 /* Center the company story while retaining the original hero layout. */
 .about-story { grid-template-columns:1fr; gap:1.75rem; text-align:center; }
-.about-story h2 { max-width:700px; margin-left:auto; margin-right:auto; }
+.about-story h2 { max-width:100%; margin-left:auto; margin-right:auto; font-size:clamp(.75rem, 4vw, 3rem); white-space:nowrap; }
 .about-story-copy { max-width:100%; margin:0 auto; text-align:justify; }
 
 /* Home hero motion keeps the existing artwork and rotating copy intact. */
