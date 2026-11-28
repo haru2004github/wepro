@@ -167,3 +167,44 @@ a:focus-visible, button:focus-visible { outline:3px solid #f69b50; outline-offse
 .brand-group { margin-top:2.5rem; }
 .brand-heading { color:#17364d; font-size:1.4rem; font-weight:750; margin-bottom:1rem; padding-bottom:.7rem; border-bottom:1px solid #cddce5; }
 @media (prefers-reduced-motion:reduce) { .business-contact,.business-security .flex > span { transition:none; } .business-contact:hover { transform:none; } }
+
+.antivirus-heading { display:flex; justify-content:space-between; align-items:center; gap:2rem; }
+.purchase-support { display:flex; align-items:center; justify-content:space-between; gap:1.25rem; padding:1.15rem 1.3rem; background:rgba(255,255,255,.8); border:1px solid rgba(255,255,255,.95); border-radius:18px; box-shadow:0 12px 32px rgba(32,64,85,.1); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
+.purchase-support-label { color:#526477; font-weight:600; font-size:.8rem; }
+.purchase-support-number { color:#17364d; font-weight:750; font-size:1.1rem; margin-top:.2rem; white-space:nowrap; }
+.purchase-support-note { color:#64798a; font-size:.8rem; }
+.purchase-support-actions { display:flex; flex-wrap:wrap; gap:.5rem; }
+.purchase-support-actions a { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; padding:.65rem .85rem; border-radius:10px; font-size:.85rem; font-weight:700; text-decoration:none; transition:transform .25s ease,box-shadow .25s ease; }
+.support-viber { background:#665cac; color:white; } .support-call { background:#e8f0f5; color:#23465c; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) { .purchase-support-actions a:hover { transform:translateY(-3px); box-shadow:0 8px 18px rgba(25,51,73,.18); } }
+@media (max-width:850px) { .antivirus-heading { flex-direction:column; align-items:stretch; } .purchase-support { width:100%; } }
+@media (max-width:480px) { .purchase-support { align-items:flex-start; flex-direction:column; } }
+@media (prefers-reduced-motion:reduce) { .purchase-support-actions a { transition:none; } }
+
+/* Purchasing support panels: paired message and contact actions. */
+.business-layout { display:flex; align-items:center; justify-content:space-between; gap:2.5rem; }
+.business-copy { min-width:0; }
+.purchase-support { flex:0 1 510px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:stretch; gap:0; padding:1.4rem; border-radius:20px; }
+.support-intro { display:flex; gap:.8rem; align-items:flex-start; padding-right:1.1rem; }
+.support-icon { display:flex; flex-shrink:0; align-items:center; justify-content:center; width:42px; height:42px; border-radius:13px; background:#fff1e8; color:#c85b19; font-size:1.1rem; }
+.support-kicker { color:#ad5b28; font-size:.65rem; font-weight:750; letter-spacing:.1em; margin:0 0 .4rem; }
+.purchase-support-label { color:#203b50; font-size:.94rem; font-weight:700; line-height:1.45; }
+.support-contact { padding-left:1.25rem; border-left:1px solid #d6e3eb; }
+.purchase-support-note { color:#6c8190; font-size:.7rem; letter-spacing:.09em; font-weight:700; }
+.purchase-support-number { color:#17364d; font-size:1.05rem; margin:.3rem 0 .7rem; }
+.purchase-support-actions { display:flex; flex-wrap:wrap; gap:.5rem; }
+.purchase-support-actions a { padding:.65rem .8rem; }
+.business-security .purchase-support { background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.07)); border-color:rgba(255,255,255,.25); box-shadow:0 18px 40px rgba(2,20,35,.22); }
+.business-security .support-icon { background:rgba(255,167,99,.18); color:#ffbd86; }
+.business-security .support-kicker { color:#ffbe8b; }
+.business-security .purchase-support-label,.business-security .purchase-support-number { color:#fff; }
+.business-security .purchase-support-note { color:#c5d9e5; }
+.business-security .support-contact { border-color:rgba(255,255,255,.2); }
+@media (max-width:1050px) { .business-layout { flex-wrap:wrap; } .business-layout .purchase-support { flex-basis:100%; max-width:600px; } }
+@media (max-width:850px) { .antivirus-heading .purchase-support { max-width:600px; flex-basis:auto; } }
+@media (max-width:480px) { .purchase-support { display:grid; grid-template-columns:1fr; gap:1rem; } .support-intro { padding-right:0; } .support-contact { padding:1rem 0 0; border-left:0; border-top:1px solid #d6e3eb; } .business-security .support-contact { border-color:rgba(255,255,255,.2); } }
+
+/* Brand-orange curved pointer between the support message and contact details. */
+.purchase-support { position:relative; padding-top:2.4rem; }
+.support-arc { position:absolute; top:.35rem; left:27%; width:46%; height:2rem; color:#f47d2b; pointer-events:none; }
+@media (max-width:480px) { .purchase-support { padding-top:2.5rem; } .support-arc { left:auto; right:1.2rem; width:110px; } }

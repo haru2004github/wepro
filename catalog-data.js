@@ -1,3 +1,9 @@
+// Change USD_TO_MMK when the exchange rate changes. Existing prices are based on 5,180 MMK per USD.
+const USD_TO_MMK = 5180;
+const BASE_USD_TO_MMK = 5180;
+function priceInMMK(baseAmount) {
+  return Math.round(baseAmount / BASE_USD_TO_MMK * USD_TO_MMK);
+}
 const catalog = [
   {
     "id": "bitdefender-antivirus-plus",
