@@ -10,7 +10,7 @@ const catalog = [
     "name": "Bitdefender Antivirus Plus",
     "brand": "Bitdefender",
     "devices": "1 or 3",
-    "img": "catalog/Products/Bitdefender/antivirus plus.jpg",
+    "img": "catalog/transparent/bitdefender-antivirus-plus.png",
     "sections": {
       "Windows only": [
         "Complete Real-Time Data Protection",
@@ -99,7 +99,7 @@ const catalog = [
     "name": "Bitdefender Antivirus for Mac",
     "brand": "Bitdefender",
     "devices": "1 or 3",
-    "img": "catalog/Products/Bitdefender/antivirus-for-mac.png",
+    "img": "catalog/transparent/bitdefender-antivirus-mac.png",
     "sections": {
       "Mac": [
         "Safe Files",
@@ -223,7 +223,7 @@ const catalog = [
     "name": "Bitdefender Ultimate Security",
     "brand": "Bitdefender",
     "devices": "On request",
-    "img": "catalog/Products/Bitdefender/ultimate security.jpg",
+    "img": "catalog/transparent/bitdefender-ultimate-security.png",
     "sections": {},
     "note": "Available upon special request.",
     "prices": []
@@ -313,7 +313,7 @@ const catalog = [
     "name": "Kaspersky Standard",
     "brand": "Kaspersky",
     "devices": "1, 3 or 5",
-    "img": "catalog/Products/Kaspersky/kaspersky standard.webp",
+    "img": "catalog/transparent/kaspersky-standard.png",
     "sections": {
       "Private and Uninterrupted Browsing": [
         "Stalkerware Detection",
@@ -380,7 +380,7 @@ const catalog = [
     "name": "Kaspersky Plus",
     "brand": "Kaspersky",
     "devices": "1, 3, 5 or 10",
-    "img": "catalog/Products/Kaspersky/kaspersky plus.webp",
+    "img": "catalog/transparent/kaspersky-plus.png",
     "sections": {
       "Private and Uninterrupted Browsing": [
         "Stalkerware Detection",
@@ -551,7 +551,7 @@ const catalog = [
     "name": "McAfee Total Protection",
     "brand": "McAfee",
     "devices": "1, 3, 5 or 10",
-    "img": "catalog/Products/McAfee/total security.jpg",
+    "img": "catalog/transparent/mcafee-total-protection.png",
     "sections": {
       "Features": [
         "Scam Detector",

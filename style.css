@@ -208,3 +208,75 @@ a:focus-visible, button:focus-visible { outline:3px solid #f69b50; outline-offse
 .purchase-support { position:relative; padding-top:2.4rem; }
 .support-arc { position:absolute; top:.35rem; left:27%; width:46%; height:2rem; color:#f47d2b; pointer-events:none; }
 @media (max-width:480px) { .purchase-support { padding-top:2.5rem; } .support-arc { left:auto; right:1.2rem; width:110px; } }
+
+/* Product imagery gets a dedicated, larger showcase. */
+.corporate-products #detail > .product-hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(2rem,5vw,4rem); align-items:center; }
+.corporate-products #detail > .product-hero > .product-hero-image { min-height:420px; height:clamp(420px,42vw,560px); display:flex; align-items:center; justify-content:center; padding:1.75rem; border-radius:20px; background:rgba(255,255,255,.86); border:1px solid rgba(255,255,255,.95); box-shadow:0 16px 36px rgba(36,56,78,.08); }
+.product-hero-image img { display:block; width:100%; height:100%; object-fit:contain; }
+.product-hero-copy h1 { line-height:1.12; }
+@media (max-width:767px) { .corporate-products #detail > .product-hero { grid-template-columns:1fr; gap:1.5rem; } .corporate-products #detail > .product-hero > .product-hero-image { min-height:300px; height:340px; } }
+
+/* Give rotating hero headlines breathing room. */
+#home h1 { line-height:1.18; }
+/* Larger product imagery with a restrained entrance and hover. */
+.corporate-products #detail > .product-hero > .product-hero-image { overflow:hidden; padding:.5rem; }
+.product-hero-image img { transform:scale(1.12); transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .55s ease; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) { .product-hero-image:hover img { transform:scale(1.2) translateY(-3px); filter:drop-shadow(0 12px 14px rgba(21,49,69,.12)); } }
+@media (prefers-reduced-motion:no-preference) { .product-hero-image { animation:product-showcase .7s cubic-bezier(.2,.7,.2,1) backwards; } }
+@keyframes product-showcase { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+@media (prefers-reduced-motion:reduce) { .product-hero-image img { transition:none; } }
+
+/* Partner-provided logos sit on a light field so dark lettering stays readable. */
+#partners img[src*="partner-company/"]:not([src*="G_DATA_"]):not([src*="Tenable"]) { background:#fff; border-radius:10px; padding:.7rem; }
+#partners img[src*="partner-company/Drweb"] { padding:.2rem; }
+
+/* Blend supplied partner logos into the dark tiles while retaining the original assets. */
+#partners img[src*="partner-company/"] { background:transparent !important; padding:0 !important; border-radius:0; }
+#partners img[src*="partner-company/mcafee"],
+#partners img[src*="partner-company/bitdefender"],
+#partners img[src*="partner-company/Checkpoint"],
+#partners img[src*="partner-company/fortinet"],
+#partners img[src*="partner-company/kaspersky"],
+#partners img[src*="partner-company/trend%20ai"],
+#partners img[src*="partner-company/trend ai"],
+#partners img[src*="partner-company/ubiquiti"],
+#partners img[src*="partner-company/huawei"],
+#partners img[src*="partner-company/red%20hat"],
+#partners img[src*="partner-company/red hat"],
+#partners img[src*="partner-company/cannon"],
+#partners img[src*="partner-company/splunk"],
+#partners img[src*="partner-company/prolink"] { filter:invert(1) hue-rotate(180deg) !important; mix-blend-mode:screen; }
+
+/* Keep the blend inside each card so the logo background disappears into its surface. */
+.partner-grid > div { isolation:isolate; background-color:#192231; }
+
+#partners img[src*="partner-company/cisco-com-logo"] { mix-blend-mode:screen; }
+
+/* Keep the logo treatment unchanged during hover; only the card itself moves. */
+#partners .partner-grid > div:hover img[src*="partner-company/"],
+#partners .partner-grid > div:hover img[src*="canon-transparent"] { background:transparent !important; }
+
+/* Larger partner marks and product images, without cutting off their edges. */
+#partners .partner-grid > div { padding:1rem; }
+#partners .partner-grid #drweb { padding:0 !important; }
+#partners .partner-grid #drweb img { object-fit:cover; width:100%; height:100%; transform:none; }
+#partners .partner-grid #drweb:hover img { transform:none; }
+.corporate-products #detail > .product-hero > .product-hero-image { height:clamp(440px,46vw,640px); padding:1rem; background:#eef4f8; overflow:hidden; }
+.product-hero-image img { transform:scale(.98); mix-blend-mode:multiply; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) { .product-hero-image:hover img { transform:scale(1); } }
+@media (max-width:767px) { .corporate-products #detail > .product-hero > .product-hero-image { min-height:320px; height:clamp(320px,90vw,500px); } }
+
+/* Some transparent source images contain extra empty margins. */
+.product-hero-image img[src*="catalog/transparent/kaspersky-standard"],
+.product-hero-image img[src*="catalog/transparent/kaspersky-plus"] { transform:scale(1.25); }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+ .product-hero-image:hover img[src*="catalog/transparent/kaspersky-standard"],
+ .product-hero-image:hover img[src*="catalog/transparent/kaspersky-plus"] { transform:scale(1.3); }
+}
+
+/* Footer navigation wraps cleanly as the product range grows. */
+footer .footer-nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; flex:1; }
+@media (min-width:640px) { footer .footer-nav { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (min-width:1024px) { footer .footer-nav { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+footer .footer-nav > article { min-width:0; margin-left:0; }
+footer .footer-nav a:focus-visible { outline:2px solid #ed7b28; outline-offset:3px; }
