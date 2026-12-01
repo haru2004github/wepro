@@ -1,15 +1,19 @@
-// Change USD_TO_MMK when the exchange rate changes. Existing prices are based on 5,180 MMK per USD.
+// Update this rate (MMK per 1 USD) whenever the exchange rate changes.
 const USD_TO_MMK = 5180;
+// Used only for legacy prices where the source workbook has no USD price.
 const BASE_USD_TO_MMK = 5180;
-function priceInMMK(baseAmount) {
-  return Math.round(baseAmount / BASE_USD_TO_MMK * USD_TO_MMK);
+function priceInMMK(plan) {
+  const amount = plan.usd !== undefined
+    ? Math.round(plan.usd * 100) * USD_TO_MMK / 100
+    : plan.referenceMmk * USD_TO_MMK / BASE_USD_TO_MMK;
+  return Math.ceil(amount / 500) * 500;
 }
 const catalog = [
   {
     "id": "bitdefender-antivirus-plus",
     "name": "Bitdefender Antivirus Plus",
     "brand": "Bitdefender",
-    "devices": "1 or 3",
+    "devices": "1, 3, 5 or 10",
     "img": "catalog/transparent/bitdefender-antivirus-plus.png",
     "sections": {
       "Windows only": [
@@ -39,11 +43,19 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 54900
+        "usd": 10.5
       },
       {
         "devices": 3,
-        "amount": 82500
+        "usd": 15.8
+      },
+      {
+        "devices": 5,
+        "usd": 21.1
+      },
+      {
+        "devices": 10,
+        "usd": 24.3
       }
     ]
   },
@@ -51,7 +63,7 @@ const catalog = [
     "id": "bitdefender-internet-security",
     "name": "Bitdefender Internet Security",
     "brand": "Bitdefender",
-    "devices": "1 or 3",
+    "devices": "1, 3, 5 or 10",
     "img": "catalog/Products/Bitdefender/internet security.png",
     "sections": {
       "Windows 7/8/10/11": [
@@ -86,11 +98,19 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 82500
+        "usd": 15.7
       },
       {
         "devices": 3,
-        "amount": 109000
+        "usd": 21
+      },
+      {
+        "devices": 5,
+        "usd": 26.3
+      },
+      {
+        "devices": 10,
+        "usd": 28.4
       }
     ]
   },
@@ -121,11 +141,11 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 61900
+        "usd": 11.9
       },
       {
         "devices": 3,
-        "amount": 96000
+        "usd": 18.4
       }
     ]
   },
@@ -200,11 +220,11 @@ const catalog = [
     "prices": [
       {
         "devices": 5,
-        "amount": 137000
+        "usd": 26.3
       },
       {
         "devices": 10,
-        "amount": 150000
+        "usd": 28.9
       }
     ]
   },
@@ -268,11 +288,11 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 44000
+        "usd": 8
       },
       {
         "devices": 3,
-        "amount": 55000
+        "usd": 10
       }
     ]
   },
@@ -300,11 +320,11 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 27500
+        "usd": 5
       },
       {
         "devices": 5,
-        "amount": 44000
+        "usd": 8
       }
     ]
   },
@@ -363,15 +383,15 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 53000
+        "usd": 9.8
       },
       {
         "devices": 3,
-        "amount": 98000
+        "usd": 17.8
       },
       {
         "devices": 5,
-        "amount": 132000
+        "usd": 24.2
       }
     ]
   },
@@ -439,19 +459,19 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 101200
+        "usd": 18.4
       },
       {
         "devices": 3,
-        "amount": 164400
+        "usd": 29.9
       },
       {
         "devices": 5,
-        "amount": 234400
+        "usd": 42.6
       },
       {
         "devices": 10,
-        "amount": 347800
+        "usd": 63.3
       }
     ]
   },
@@ -534,15 +554,15 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 113900
+        "usd": 20.7
       },
       {
         "devices": 3,
-        "amount": 183500
+        "usd": 33.4
       },
       {
         "devices": 5,
-        "amount": 284500
+        "usd": 51.8
       }
     ]
   },
@@ -570,19 +590,19 @@ const catalog = [
     "prices": [
       {
         "devices": 1,
-        "amount": 75500
+        "referenceMmk": 75500
       },
       {
         "devices": 3,
-        "amount": 113500
+        "referenceMmk": 113500
       },
       {
         "devices": 5,
-        "amount": 165000
+        "referenceMmk": 165000
       },
       {
         "devices": 10,
-        "amount": 221000
+        "referenceMmk": 221000
       }
     ]
   }

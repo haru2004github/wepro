@@ -77,29 +77,14 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="./style.css?v=footer-2">
+    <link rel="stylesheet" href="./style.css?v=partner-logos-4">
+    <link rel="stylesheet" href="./partner-light.css?v=4">
     <link rel="stylesheet" href="./footer.css?v=1">
-    <script>
-(() => {
-  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-    if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); }
-  }), { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
-  function observe(container) {
-    container.querySelectorAll("main section, main article, body > section, #detail section").forEach(element => {
-      if (element.dataset.corporateObserved || element.getBoundingClientRect().top < innerHeight * .85) return;
-      element.dataset.corporateObserved = "true"; element.classList.add("corporate-reveal"); observer.observe(element);
-    });
-  }
-  document.addEventListener("DOMContentLoaded", () => {
-    observe(document);
-    const detail = document.getElementById("detail");
-    if (detail) new MutationObserver(() => observe(detail)).observe(detail, { childList: true, subtree: true });
-  });
-})();
-</script>
+    <link rel="stylesheet" href="./corporate-motion.css?v=1">
+<script defer src="./corporate-motion.js?v=1"></script>
 </head>
-<body class="text-slate-800">
+<body class="text-slate-800 partners-light-page">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden"><defs><filter id="partner-black-to-alpha" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  .2126 .7152 .0722 0 0"/><feComponentTransfer result="keyed"><feFuncA type="linear" slope="4"/></feComponentTransfer><feComposite in="keyed" in2="SourceGraphic" operator="in"/></filter><filter id="partner-gdata-light" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 -.5 -.5 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter></defs></svg>
 
     <!-- Header -->
        <div class="sticky top-0 z-50 pt-3 px-3 sm:px-6 w-full transition-all duration-300" id="header-wrapper">
@@ -202,7 +187,7 @@
     <main class="w-full bg-[#0b1120] min-h-[80vh] relative overflow-hidden">
         
         <!-- Partners Section matching screenshot theme -->
-        <section id="partners" class="pt-24 pb-24 relative z-10 w-full">
+        <section id="partners" class="partner-light pt-24 pb-24 relative z-10 w-full">
             
             <div class="w-full lg:max-w-[1400px] mx-auto px-4 md:px-8 relative z-10">
                 

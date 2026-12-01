@@ -77,27 +77,10 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="./style.css?v=footer-2">
+    <link rel="stylesheet" href="./style.css?v=product-cutouts-2">
     <link rel="stylesheet" href="./footer.css?v=1">
-    <script>
-(() => {
-  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-    if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); }
-  }), { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
-  function observe(container) {
-    container.querySelectorAll("main section, main article, body > section, #detail section").forEach(element => {
-      if (element.dataset.corporateObserved || element.getBoundingClientRect().top < innerHeight * .85) return;
-      element.dataset.corporateObserved = "true"; element.classList.add("corporate-reveal"); observer.observe(element);
-    });
-  }
-  document.addEventListener("DOMContentLoaded", () => {
-    observe(document);
-    const detail = document.getElementById("detail");
-    if (detail) new MutationObserver(() => observe(detail)).observe(detail, { childList: true, subtree: true });
-  });
-})();
-</script>
+    <link rel="stylesheet" href="./corporate-motion.css?v=1">
+<script defer src="./corporate-motion.js?v=1"></script>
 </head>
 <body class="text-slate-800 corporate-products">
 
@@ -198,7 +181,7 @@
     </header>
 </div>
 
-<main class="bg-[#0b1120] text-white min-h-screen"><div class="max-w-7xl mx-auto px-6 py-12 md:py-20"><a href="./product.html#antivirus" class="text-orange-400 font-semibold">← All antivirus products</a><div id="detail" class="mt-8"></div></div></main><script src="./catalog-data.js?v=transparent-2"></script><script src="./catalog-detail.js"></script>
+<main class="bg-[#0b1120] text-white min-h-screen"><div class="max-w-7xl mx-auto px-6 py-12 md:py-20"><a href="./product.html#antivirus" class="text-orange-400 font-semibold">← All antivirus products</a><div id="detail" class="mt-8"></div></div></main><script src="./catalog-data.js?v=pricing-usd-1"></script><script src="./catalog-detail.js?v=contact-1"></script>
     <!-- Divider -->
     <div class="border-t border-slate-200"></div>
 

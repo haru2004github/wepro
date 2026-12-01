@@ -128,29 +128,23 @@ Cybersecurity Myanmar, penetration testing, vulnerability assessment, red team, 
     }
  /* navbar toggle end  */
     </style>
-    <link rel="stylesheet" href="./style.css?v=footer-2">
+    <link rel="stylesheet" href="./style.css?v=partner-logos-4">
+    <link rel="stylesheet" href="./partner-light.css?v=4">
     <link rel="stylesheet" href="./footer.css?v=1">
-    <script>
-(() => {
-  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-    if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); }
-  }), { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
-  function observe(container) {
-    container.querySelectorAll("main section, main article, body > section, #detail section").forEach(element => {
-      if (element.dataset.corporateObserved || element.getBoundingClientRect().top < innerHeight * .85) return;
-      element.dataset.corporateObserved = "true"; element.classList.add("corporate-reveal"); observer.observe(element);
-    });
-  }
-  document.addEventListener("DOMContentLoaded", () => {
-    observe(document);
-    const detail = document.getElementById("detail");
-    if (detail) new MutationObserver(() => observe(detail)).observe(detail, { childList: true, subtree: true });
-  });
-})();
-</script>
+    <link rel="stylesheet" href="./corporate-motion.css?v=1">
+<script defer src="./corporate-motion.js?v=1"></script>
+<style>
+/* Match the international partner grid in partners.html. */
+.home-international-grid > div { width: calc(50% - 0.5rem); }
+@media (min-width: 768px) { .home-international-grid > div { width: calc(33.333% - 1rem); } }
+@media (min-width: 1024px) { .home-international-grid > div { width: calc(25% - 1.125rem); } }
+@keyframes homePartnerFadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+.home-international-grid .animate-fade-up { animation: homePartnerFadeUp .8s cubic-bezier(.16,1,.3,1) both; }
+@media (prefers-reduced-motion: reduce) { .home-international-grid .animate-fade-up { animation: none; } }
+</style>
 </head>
 <body class="bg-[#F8FAFC]">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden"><defs><filter id="partner-black-to-alpha" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  .2126 .7152 .0722 0 0"/><feComponentTransfer result="keyed"><feFuncA type="linear" slope="4"/></feComponentTransfer><feComposite in="keyed" in2="SourceGraphic" operator="in"/></filter><filter id="partner-gdata-light" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 -.5 -.5 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter></defs></svg>
 
     
     <!-- Header Section -->
@@ -476,7 +470,7 @@ Cybersecurity Myanmar, penetration testing, vulnerability assessment, red team, 
 
      <!-- Partners Section -->
            <!-- Partners Section -->
-  <section id="partners" class="py-24 relative overflow-hidden bg-slate-900 w-full">
+  <section id="partners" class="partner-light py-24 relative overflow-hidden bg-slate-900 w-full">
     
     <!-- Background Tech/Glow Elements -->
     <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
@@ -564,190 +558,144 @@ Cybersecurity Myanmar, penetration testing, vulnerability assessment, red team, 
                 </div>
             </div>
 
-            <div class="w-full flex flex-col items-center mt-6">
-                <!-- Section Title -->
-                <div class="w-full max-w-4xl flex items-center justify-center mb-8 opacity-90">
-                    <div class="h-[1px] bg-gradient-to-r from-transparent to-slate-700/80 flex-1"></div>
-                    <h4 class="text-sm md:text-base text-slate-300 font-semibold px-6 tracking-[0.2em] uppercase text-center">Our International Partner and Reseller</h4>
-                    <div class="h-[1px] bg-gradient-to-l from-transparent to-slate-700/80 flex-1"></div>
-                </div>
-
-                <!-- Row 2: International Partners (4 Items) -->
-                <div class="flex flex-wrap justify-center gap-4 md:gap-6 w-full">
-                    
-                    <!-- Partner 6 -->
-                    <a href="./partners.html#drweb" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/Drweb.png" alt="International Partner 1">
-                            </div>
+            <div class="w-full flex flex-col items-center">
+                        <!-- Section Title -->
+                        <div class="w-full max-w-6xl flex items-center justify-center mb-16 opacity-90 animate-fade-up">
+                            <div class="h-[1px] bg-slate-800 flex-1"></div>
+                            <h4 class="text-xs md:text-sm text-slate-400 font-bold px-8 tracking-[0.2em] uppercase text-center">Our International Partner and Reseller</h4>
+                            <div class="h-[1px] bg-slate-800 flex-1"></div>
                         </div>
-                    </a>
 
-                    <!-- Partner 7 -->
-                    <a href="./partners.html#bitdefender" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
+                        <!-- Grid Area -->
+                        <div class="home-international-grid flex flex-wrap justify-center gap-4 md:gap-6 w-full max-w-6xl">
                             
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/bitdefender logo.png" alt="International Partner 2">
+                            <!-- Partner Item Template -->
+                            <!-- Dr. Web -->
+                            <div id="home-drweb" class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 100ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Dr. Web partner details"><img src="./assets/img/partner-company/Drweb.png" alt="Dr. Web" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
-
-                    <!-- Partner 8 -->
-                    <a href="./partners.html#fortinet" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
                             
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/fortinet-logo-r-rgb-black-red.jpg" alt="International Partner 3">
+                            <!-- Bitdefender -->
+                            <div id="home-bitdefender" class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 150ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Bitdefender partner details"><img src="./assets/img/partner-company/bitdefender logo.png" alt="Bitdefender" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                    <!-- Partner 9 -->
-                    <a href="./partners.html#checkpoint" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full  flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/Checkpoint.png" alt="International Partner 4">
+                            <!-- Fortinet -->
+                            <div id="home-fortinet" class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 200ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Fortinet partner details"><img src="./assets/img/partner-company/fortinet-logo-r-rgb-black-red.jpg" alt="Fortinet" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                    <!-- Partner 10 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/acer.svg" alt="International Partner 5">
+                            <!-- Check Point -->
+                            <div id="home-checkpoint" class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 250ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Check Point partner details"><img src="./assets/img/partner-company/Checkpoint.png" alt="Check Point" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                    <!-- Partner 11 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/lenovo.webp" alt="International Partner 6">
+                            <!-- Acer -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 300ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Acer partner details"><img src="./assets/img/partner-company/acer.svg" alt="Acer" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                    <!-- Partner 12 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partners/Sophos Silver Partner Logo.png" alt="International Partner 7">
+                            <!-- Lenovo -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 350ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Lenovo partner details"><img src="./assets/img/partner-company/lenovo.webp" alt="Lenovo" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                    <!-- Partner 13 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/trend ai.png" alt="International Partner 8">
+                            <!-- Sophos -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 400ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Sophos partner details"><img src="./assets/img/partners/Sophos Silver Partner Logo.png" alt="Sophos" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                    <!-- Partner 14 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/ruijie.png" alt="International Partner 9">
+                            <!-- Trend Micro -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 450ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Trend Micro partner details"><img src="./assets/img/partner-company/trend ai.png" alt="Trend Micro" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                     <!-- Partner 15 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/kaspersky logo.png" alt="International Partner 9">
+                            <!-- Ruijie -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 500ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Ruijie partner details"><img src="./assets/img/partner-company/ruijie.png" alt="Ruijie" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                     <!-- Partner 16 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/dell-com-logo.png" alt="Dell Logo">
+                            <!-- Kaspersky -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 550ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Kaspersky partner details"><img src="./assets/img/partner-company/kaspersky logo.png" alt="Kaspersky" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                     <!-- Partner 17 -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/cisco-com-logo.png" alt="Cisco Logo">
+                            <!-- Dell -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 600ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Dell partner details"><img src="./assets/img/partner-company/dell-com-logo.png" alt="Dell" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
 
-                     <!-- Partner 18 -->
-                    <!-- Hack The Box temporarily hidden
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partners/hackthebox.webp" alt="Hack The Box Logo">
+                            <!-- Cisco -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 650ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Cisco partner details"><img src="./assets/img/partner-company/cisco-com-logo.png" alt="Cisco" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
-                        </div>
-                    </a>
-                    -->
 
-                     <!-- Partner McAfee -->
-                    <a href="./partners.html" class="group w-36 h-32 sm:w-60 sm:h-40 shadow-lg hover:shadow-blue-500/20 transition-all duration-150 hover:-translate-y-2 cursor-pointer">
-                        <div class="pro-card-wrapper w-full h-full border border-slate-700/50 group-hover:border-transparent transition-colors duration-150">
-                            <div class="pro-card-inner"></div>
-                            <div class="absolute top-0 inset-x-8 h-[1px] bg-gradient-to-r from-transparent via-blue-400/50 to-transparent z-20 group-hover:opacity-0 transition-opacity duration-150"></div>
-                            
-                            <div class="relative z-20 w-full h-full p-2 flex justify-center items-center">
-                                <img class="w-full h-full object-contain filter drop-shadow-md transition-transform duration-150 group-hover:scale-105" src="./assets/img/partner-company/mcafee.jpg" alt="McAfee Logo">
+                            <!-- McAfee -->
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 700ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View McAfee partner details"><img src="./assets/img/partner-company/mcafee.jpg" alt="McAfee" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
                             </div>
+
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Ubiquiti partner details"><img src="./assets/img/partner-company/ubiquiti.jpg" alt="Ubiquiti" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Huawei partner details"><img src="./assets/img/partner-company/huawei.png" alt="Huawei" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View G Data partner details"><img src="./assets/img/partner-company/G_DATA_CyberDefense_Logo_2CW.png" alt="G Data" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Red Hat partner details"><img src="./assets/img/partner-company/red hat logo.svg" alt="Red Hat" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Canon partner details"><img src="./assets/img/partners/canon-transparent.png" alt="Canon" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Splunk partner details"><img src="./assets/img/partner-company/splunk.png" alt="Splunk" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Intel partner details"><img src="./assets/img/partner-company/Intel.png" alt="Intel" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Prolink partner details"><img src="./assets/img/partner-company/prolink.png" alt="Prolink" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+                            <div class="partner-added group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]"><a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Tenable partner details"><img src="./assets/img/partner-company/Tenable.png" alt="Tenable" class="relative z-10 w-full h-full object-contain transition-transform duration-500 group-hover:scale-105" loading="lazy"></a></div>
+
+                            <!-- Hack The Box -->
+                            <!-- Hack The Box temporarily hidden
+                            <div class="group relative rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-white/20 hover:bg-white/10 transition-all duration-500 cursor-pointer animate-fade-up aspect-[3/2] flex items-center justify-center p-6 md:p-8 overflow-hidden hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(59,130,246,0.2)]" style="animation-delay: 750ms;">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/0 group-hover:from-blue-500/10 group-hover:via-transparent group-hover:to-orange-500/10 transition-all duration-500"></div>
+                                <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-blue-400/0 group-hover:via-blue-400/50 to-transparent transition-all duration-500"></div>
+                                <div class="absolute bottom-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-orange-400/0 group-hover:via-orange-400/50 to-transparent transition-all duration-500"></div>
+                                <a href="./partners.html" class="relative z-10 block w-full h-full" aria-label="View Hack The Box partner details"><img src="./assets/img/partners/hackthebox.webp" alt="Hack The Box" class="relative z-10 w-full h-full object-contain filter drop-shadow-md transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]"></a>
+                            </div>
+                            -->
+
                         </div>
-                    </a>
-
-
-                </div>
-            </div>
+                    </div>
         </div>
         
     </div>
@@ -857,7 +805,7 @@ Cybersecurity Myanmar, penetration testing, vulnerability assessment, red team, 
                 <!-- card design start  -->
                  <div class="group ">
                     <div class="rounded-2xl shadow-xl overflow-hidden bg-white h-[250px] flex justify-center">
-                        <img class="hover:scale-[1.1] duration-300 h-full" src="./assets/img/customers/Ministry of Information.png" alt="">
+                        <img class="hover:scale-[1.1] duration-300 h-full object-contain" src="./assets/img/customers/ministry-of-information-restored.png" alt="Ministry of Information logo" loading="lazy">
                     </div>
 
                     <h2 class="text-xl text-white font-bold mt-5 uppercase">
@@ -866,9 +814,27 @@ Cybersecurity Myanmar, penetration testing, vulnerability assessment, red team, 
                     <p class="text-slate-300 text-lg mt-3 ">
                        Web Server & Web Portal Pentesting
                     </p>
+                    <p class="text-slate-300 text-lg mt-1">Endpoint System</p>
 
                  </div>
                 <!-- card design end  -->
+
+                <div class="group">
+                    <div class="rounded-2xl shadow-xl overflow-hidden bg-white h-[250px] flex justify-center">
+                        <img class="hover:scale-[1.1] duration-300 h-full object-contain" src="./assets/img/customers/amyotha-hluttaw.png" alt="Myanmar emblem for Amyotha Hluttaw" loading="lazy">
+                    </div>
+                    <h2 class="text-xl text-white font-bold mt-5 uppercase">Amyotha Hluttaw</h2>
+                    <p class="text-slate-300 text-lg mt-3">Web Portal Pentesting</p>
+                    <p class="text-slate-300 text-lg mt-1">Endpoint Detection &amp; Response System</p>
+                </div>
+
+                <div class="group">
+                    <div class="rounded-2xl shadow-xl overflow-hidden bg-white h-[250px] flex justify-center">
+                        <img class="hover:scale-[1.1] duration-300 h-full object-contain" src="./assets/img/customers/aggc-partners.png" alt="AGGC Partners logo" loading="lazy">
+                    </div>
+                    <h2 class="text-xl text-white font-bold mt-5 uppercase">AGGC</h2>
+                    <p class="text-slate-300 text-lg mt-3">Website Development</p>
+                </div>
 
                 <!-- card design start  -->
                  <div class="group ">

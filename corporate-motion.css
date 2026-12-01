@@ -1,0 +1,12 @@
+/* Shared finishing touches for the existing site, without changing its content. */
+.corporate-reveal { opacity:0; transform:translateY(20px); transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1); }
+.corporate-reveal.is-visible { opacity:1; transform:none; }
+@media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }
+@media (prefers-reduced-motion:reduce) { .corporate-reveal { opacity:1; transform:none; transition:none; } }
+
+.product-options { display:flex; flex-direction:column; gap:.35rem; margin-top:1.25rem; padding:.85rem 1rem; border:1px solid #dbe7ee; border-radius:.85rem; background:#f3f8fb; color:#38556b; font-size:.875rem; }
+.product-options-label { color:#61798a; font-size:.7rem; font-weight:700; letter-spacing:.09em; }
+.product-enquire { display:inline-flex; align-items:center; justify-content:center; margin-top:.8rem; padding:.7rem 1rem; border:1px solid #f0a06e; border-radius:.75rem; color:#9d460d; font-size:.875rem; font-weight:700; transition:background .2s,color .2s,transform .2s; }
+@media (hover:hover) { .product-enquire:hover { background:#d9681b; color:#fff; transform:translateY(-2px); } }
+.product-enquire:focus-visible { outline:3px solid #f69b50; outline-offset:3px; }
+@media (prefers-reduced-motion:reduce) { .product-enquire { transition:none; } .product-enquire:hover { transform:none; } }

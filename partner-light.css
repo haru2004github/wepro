@@ -1,0 +1,57 @@
+/* A light, consistent setting for the original partner artwork. */
+.partners-light-page main { background:#f5f9fc !important; }
+#partners.partner-light { background:radial-gradient(ellipse at 12% 8%,rgba(181,215,235,.58),transparent 38%),radial-gradient(ellipse at 90% 43%,rgba(255,222,194,.48),transparent 32%),linear-gradient(155deg,#f7fbfe 0%,#e6f1f8 52%,#f4f8fb 100%) !important; color:#172e40; }
+#partners.partner-light h3 { color:#172e40 !important; }
+#partners.partner-light h4 { color:#476074 !important; line-height:1.5; }
+#partners.partner-light p { color:#52687a !important; }
+#partners.partner-light h2 { color:#d96b23 !important; }
+#partners.partner-light h4 + div, #partners.partner-light div:has(+ h4) { background:#d5e2e9 !important; }
+#partners.partner-light > .absolute { opacity:.22; }
+
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div,
+#partners.partner-light .pro-card-wrapper {
+  background:#fff !important;
+  border:1px solid #d3e2ec !important;
+  box-shadow:0 10px 28px rgba(35,74,101,.10),0 2px 7px rgba(35,74,101,.04) !important;
+  border-radius:1rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div:hover,
+#partners.partner-light .group:hover .pro-card-wrapper {
+  border-color:#9dc4da !important;
+  box-shadow:0 18px 38px rgba(36,90,123,.17),0 4px 12px rgba(36,90,123,.06) !important;
+}
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div::before { content:""; position:absolute; z-index:2; top:0; left:20%; right:20%; height:3px; border-radius:0 0 6px 6px; background:linear-gradient(90deg,#a8d2e8,#5e9fca,#f5aa70); opacity:.65; transition:opacity .25s ease,left .25s ease,right .25s ease; pointer-events:none; }
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div:hover::before { left:10%; right:10%; opacity:1; }
+#partners.partner-light .pro-card-wrapper::before { display:none; }
+#partners.partner-light .pro-card-inner { background:#fff; }
+#partners.partner-light .pro-card-wrapper img[src*="NetrixMyanmar"] { filter:invert(1) hue-rotate(180deg); }
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div > .absolute { opacity:0 !important; }
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div { padding:1.4rem !important; }
+#partners.partner-light :is(.partner-grid,.home-international-grid) img {
+  background:transparent !important;
+  filter:none !important;
+  mix-blend-mode:normal !important;
+  clip-path:none !important;
+  object-fit:contain !important;
+  transition:transform .3s ease;
+}
+/* These partner-supplied files use white lettering for dark surfaces. */
+#partners.partner-light :is(.partner-grid,.home-international-grid) img[src*="G_DATA_"] { filter:url("#partner-gdata-light") !important; }
+#partners.partner-light :is(.partner-grid,.home-international-grid) img[src*="Tenable"] { filter:brightness(0) saturate(100%) !important; }
+#partners.partner-light :is(.partner-grid,.home-international-grid) img[src*="Sophos"] { filter:invert(1) hue-rotate(180deg) !important; }
+/* Enlarge artwork with extra built-in whitespace, while keeping it inside the card. */
+#partners.partner-light :is(.partner-grid,.home-international-grid) img[src*="bitdefender"],
+#partners.partner-light :is(.partner-grid,.home-international-grid) img[src*="kaspersky"] { transform:scale(1.13); }
+#partners.partner-light :is(.partner-grid,.home-international-grid) img[src*="mcafee"],
+#partners.partner-light :is(.partner-grid,.home-international-grid) img[src*="Tenable"] { transform:scale(1.3); }
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div:hover img[src*="bitdefender"],
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div:hover img[src*="kaspersky"] { transform:scale(1.18); }
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div:hover img[src*="mcafee"],
+#partners.partner-light :is(.partner-grid,.home-international-grid) > div:hover img[src*="Tenable"] { transform:scale(1.35); }
+#partners.partner-light :is(.partner-grid,.home-international-grid) :is(#drweb,#home-drweb) { padding:0 !important; }
+#partners.partner-light :is(#drweb,#home-drweb) img { object-fit:cover !important; }
+@media (prefers-reduced-motion:reduce) {
+  #partners.partner-light :is(.partner-grid,.home-international-grid) > div,
+  #partners.partner-light :is(.partner-grid,.home-international-grid) img { transition:none; }
+}
